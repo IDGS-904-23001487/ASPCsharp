@@ -1,0 +1,169 @@
+﻿@{ ViewBag.Title = "Cinepolis";}
+
+<style>
+    .panel-cinepolis {
+        font-family: Arial, sans-serif;
+        background: #0A1128;
+        border: 1px solid #FFFFFF;
+        border-radius: 4px;
+        padding: 20px;
+        margin-top: 20px;
+        color: #FFF;
+    }
+
+    .panel-titulo, .seccion-titulo {
+        color: #FFCC00;
+        font-weight: bold;
+    }
+
+    .panel-titulo {
+        text-align: center;
+        background: #002244;
+        padding: 10px;
+        border-radius: 4px;
+        margin-bottom: 20px;
+        font-size: 1.3rem;
+        letter-spacing: 2px;
+    }
+
+    .seccion {
+        border: 1px solid #FFFFFF;
+        background: #0F1C3F;
+        border-radius: 4px;
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+
+    .seccion-titulo {
+        margin-bottom: 12px;
+        font-size: 1rem;
+        text-transform: uppercase;
+    }
+
+    .fila-campo {
+        display: flex;
+        align-items: center;
+        margin-bottom: 12px;
+    }
+
+        .fila-campo label {
+            width: 180px;
+            font-size: 0.9rem;
+        }
+
+        .fila-campo input[type="text"], .fila-campo input[type="number"], .campo-salida {
+            border: 1px solid #FFFFFF;
+            background: #FFF;
+            color: #000;
+            padding: 5px;
+            width: 160px;
+            border-radius: 2px;
+        }
+
+        .fila-campo input[type="radio"] {
+            accent-color: #FFCC00;
+        }
+
+    .campo-salida {
+        border-color: #FFCC00;
+        font-weight: bold;
+        display: inline-block;
+        min-height: 20px;
+    }
+
+    .seccion-acciones {
+        text-align: center;
+    }
+
+    .btn-procesar, .btn-salir {
+        padding: 6px 20px;
+        border-radius: 2px;
+        font-size: 0.9rem;
+        text-decoration: none;
+        display: inline-block;
+    }
+
+    .btn-procesar {
+        background: #FFCC00;
+        color: #0A1128;
+        border: none;
+        font-weight: bold;
+        margin-right: 10px;
+        cursor: pointer;
+    }
+
+    .btn-salir {
+        background: #1A2942;
+        color: #FFF;
+        border: 1px solid #FFFFFF;
+    }
+</style>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="panel-cinepolis">
+                <div class="panel-titulo">Cinepolis</div>
+
+                @using (Html.BeginForm())
+                {
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="seccion">
+                                <div class="seccion-titulo">Entradas</div>
+                                <div class="fila-campo">
+                                    <label>Nombre</label>
+                                    <input type="text" name="Nombre" />
+                                </div>
+                                <div class="fila-campo">
+                                    <label>Cantidad Compradores</label>
+                                    <input type="number" name="CantidadCompradores" min="1" />
+                                </div>
+                                <div class="fila-campo">
+                                    <label>Tarjeta Socio</label>
+                                    <input type="radio" name="Tarjeta" value="true" /> Sí &nbsp;&nbsp;
+                                    <input type="radio" name="Tarjeta" value="false" checked /> No
+                                </div>
+                                <div class="fila-campo">
+                                    <label>Boletos</label>
+                                    <input type="number" name="CantidadBoletos" min="1" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="seccion">
+                                <div class="seccion-titulo">Salidas</div>
+                                <div class="fila-campo">
+                                    <label>Valor a Pagar</label>
+                                    <span class="campo-salida">
+                                        @if (ViewBag.Total != null)
+                                        {
+                                            @String.Format("${0:N2}", ViewBag.Total)
+                                        }
+                                        else
+                                        {
+                                            <span>$0.00</span>
+                                        }
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="seccion">
+                        <div class="seccion-titulo">Acciones</div>
+                        <div class="seccion-acciones">
+                            <button type="submit" class="btn-procesar">Procesar</button>
+                            @Html.ActionLink("Salir", "Index", "Home", null, new { @class = "btn-salir" })
+                        </div>
+                    </div>
+                }
+
+                @if (ViewBag.Error != null)
+                {
+                    <p style="color:#FF4D4D; text-align:center; font-weight:bold; margin-top:15px;">@ViewBag.Error</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>

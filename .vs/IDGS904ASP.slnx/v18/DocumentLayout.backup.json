@@ -3,44 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\crist\\documents\\cardiel904\\idgs904asp\\idgs904asp\\controllers\\cinepoliscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\controllers\\cinepoliscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\crist\\documents\\cardiel904\\idgs904asp\\idgs904asp\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\crist\\documents\\cardiel904\\idgs904asp\\idgs904asp\\views\\cinepolis\\cinepolis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\views\\cinepolis\\cinepolis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\crist\\documents\\cardiel904\\idgs904asp\\idgs904asp\\controllers\\cinepoliscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\controllers\\cinepoliscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\crist\\documents\\cardiel904\\idgs904asp\\idgs904asp\\controllers\\resistenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\controllers\\resistenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\crist\\documents\\cardiel904\\idgs904asp\\idgs904asp\\models\\resistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\models\\resistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\crist\\documents\\cardiel904\\idgs904asp\\idgs904asp\\models\\cinepolis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\models\\cinepolis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\crist\\documents\\cardiel904\\idgs904asp\\idgs904asp\\views\\pruebas\\empleado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\views\\pruebas\\empleado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\crist\\documents\\cardiel904\\idgs904asp\\idgs904asp\\controllers\\pruebascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\controllers\\pruebascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\crist\\documents\\cardiel904\\idgs904asp\\idgs904asp\\views\\pruebas\\contacto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\views\\pruebas\\contacto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\crist\\documents\\cardiel904\\idgs904asp\\idgs904asp\\views\\pruebas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\views\\pruebas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\crist\\documents\\cardiel904\\idgs904asp\\idgs904asp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\crist\\documents\\cardiel904\\idgs904asp\\idgs904asp\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{35FA5640-06AA-40D0-85E7-AFD1B36F8564}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -53,137 +33,72 @@
           "SelectedChildIndex": 4,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "RouteConfig.cs",
-              "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\App_Start\\RouteConfig.cs",
-              "RelativeDocumentMoniker": "IDGS904ASP\\App_Start\\RouteConfig.cs",
-              "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\App_Start\\RouteConfig.cs",
-              "RelativeToolTip": "IDGS904ASP\\App_Start\\RouteConfig.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T02:17:42.878Z",
-              "EditorCaption": ""
-            },
-            {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Cinepolis.cshtml",
-              "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Views\\Cinepolis\\Cinepolis.cshtml",
-              "RelativeDocumentMoniker": "IDGS904ASP\\Views\\Cinepolis\\Cinepolis.cshtml",
-              "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Views\\Cinepolis\\Cinepolis.cshtml",
-              "RelativeToolTip": "IDGS904ASP\\Views\\Cinepolis\\Cinepolis.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-14T02:16:37.159Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Cinepolis.cs",
-              "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Models\\Cinepolis.cs",
-              "RelativeDocumentMoniker": "IDGS904ASP\\Models\\Cinepolis.cs",
-              "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Models\\Cinepolis.cs",
-              "RelativeToolTip": "IDGS904ASP\\Models\\Cinepolis.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Title": "Resistencia.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Models\\Resistencia.cs",
+              "RelativeDocumentMoniker": "IDGS904ASP\\Models\\Resistencia.cs",
+              "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Models\\Resistencia.cs",
+              "RelativeToolTip": "IDGS904ASP\\Models\\Resistencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T02:12:48.144Z",
+              "WhenOpened": "2026-05-22T00:50:06.315Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
+              "Title": "ResistenciaController.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Controllers\\ResistenciaController.cs",
+              "RelativeDocumentMoniker": "IDGS904ASP\\Controllers\\ResistenciaController.cs",
+              "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Controllers\\ResistenciaController.cs",
+              "RelativeToolTip": "IDGS904ASP\\Controllers\\ResistenciaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:49:55.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "CinepolisController.cs",
               "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Controllers\\CinepolisController.cs",
               "RelativeDocumentMoniker": "IDGS904ASP\\Controllers\\CinepolisController.cs",
               "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Controllers\\CinepolisController.cs",
               "RelativeToolTip": "IDGS904ASP\\Controllers\\CinepolisController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T02:11:59.144Z",
+              "WhenOpened": "2026-05-22T00:35:50.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cinepolis.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Views\\Cinepolis\\Cinepolis.cshtml",
+              "RelativeDocumentMoniker": "IDGS904ASP\\Views\\Cinepolis\\Cinepolis.cshtml",
+              "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Views\\Cinepolis\\Cinepolis.cshtml",
+              "RelativeToolTip": "IDGS904ASP\\Views\\Cinepolis\\Cinepolis.cshtml",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAswKgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T00:35:48.573Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Empleado.cshtml",
-              "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\Empleado.cshtml",
-              "RelativeDocumentMoniker": "IDGS904ASP\\Views\\Pruebas\\Empleado.cshtml",
-              "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\Empleado.cshtml",
-              "RelativeToolTip": "IDGS904ASP\\Views\\Pruebas\\Empleado.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-14T02:03:13.586Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Contacto.cshtml",
-              "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\Contacto.cshtml",
-              "RelativeDocumentMoniker": "IDGS904ASP\\Views\\Pruebas\\Contacto.cshtml",
-              "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\Contacto.cshtml",
-              "RelativeToolTip": "IDGS904ASP\\Views\\Pruebas\\Contacto.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-14T01:40:23.806Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\Index.cshtml",
-              "RelativeDocumentMoniker": "IDGS904ASP\\Views\\Pruebas\\Index.cshtml",
-              "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\Index.cshtml",
-              "RelativeToolTip": "IDGS904ASP\\Views\\Pruebas\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-14T01:32:34.696Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "PruebasController.cs",
-              "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Controllers\\PruebasController.cs",
-              "RelativeDocumentMoniker": "IDGS904ASP\\Controllers\\PruebasController.cs",
-              "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Controllers\\PruebasController.cs",
-              "RelativeToolTip": "IDGS904ASP\\Controllers\\PruebasController.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAswBoAAAAiAAAAAAAAAA==",
+              "Title": "Cinepolis.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Models\\Cinepolis.cs",
+              "RelativeDocumentMoniker": "IDGS904ASP\\Models\\Cinepolis.cs",
+              "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Models\\Cinepolis.cs",
+              "RelativeToolTip": "IDGS904ASP\\Models\\Cinepolis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T01:31:20.137Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "IDGS904ASP\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "IDGS904ASP\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T01:05:19.029Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Persona.cs",
-              "DocumentMoniker": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Models\\Persona.cs",
-              "RelativeDocumentMoniker": "IDGS904ASP\\Models\\Persona.cs",
-              "ToolTip": "C:\\Users\\crist\\Documents\\Cardiel904\\IDGS904ASP\\IDGS904ASP\\Models\\Persona.cs",
-              "RelativeToolTip": "IDGS904ASP\\Models\\Persona.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T01:02:40.275Z",
+              "WhenOpened": "2026-05-22T00:35:46.527Z",
               "EditorCaption": ""
             }
           ]
